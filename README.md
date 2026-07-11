@@ -25,8 +25,8 @@ Build a small C++ application using classes, inheritance, STL containers, and fi
 ```bash
 make
 ./library_app
-
+<br>
 ## Sample Output
-
+![alt text](image.png)
 
 Author - Chandra
